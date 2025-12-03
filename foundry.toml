@@ -1,5 +1,4 @@
 [profile.default]
-root = "solidity"
 src = "src"
 out = "out"
 libs = [ "lib" ]
